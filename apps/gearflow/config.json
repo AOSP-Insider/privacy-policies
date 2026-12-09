@@ -1,0 +1,14 @@
+{
+  "interstitial_enabled": true,
+  "first_ad_level": 11,
+  "interstitial_every_wins": 3,
+  "interstitial_cooldown_sec": 120,
+  "session_grace_sec": 300,
+  "rewarded_enabled": true,
+  "rewarded_per_day": 5,
+  "hint_every_levels": 10,
+  "skin_unlock_ads": 3,
+  "noads_bonus_hints": 5,
+  "review_level": 30,
+  "level_swaps": []
+}
