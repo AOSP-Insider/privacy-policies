@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AOSP Insider Privacy Policy</title>
+  <meta name="description" content="How AOSP Insider handles your information: what is collected, why, who processes it, and how to export or delete it.">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<main>
+  <div class="card">
+    <nav><a href="./">Privacy</a> &middot; <a href="terms/">Terms</a> &middot; <a href="delete-data/">Data deletion</a></nav>
+    <h1>AOSP Insider</h1>
+    <p class="muted">Privacy Policy &middot; Effective December 23, 2026 &middot; Package com.sdcode.aospinsider</p>
+
+    <p>AOSP Insider ("the app") is a learning and troubleshooting app for Android platform and embedded engineers,
+    published by Samir Dubey ("we", "us"). This policy explains what information the app and its server handle, why,
+    who processes it for us, and the choices you have. We do not sell your personal information, we do not show ads,
+    and we do not ask for your contacts, photos, files, microphone, camera or location.</p>
+
+    <h2>1. Using the app without an account</h2>
+    <p>You can read cards, search fixes and use most of the app without signing in. Your progress, bookmarks and
+    settings are then kept only in the app's private storage on your device. Android backup is turned off for the
+    app, so this data is not copied to your Google backup. Content you browse is fetched from our server; like any
+    web request this exposes your IP address to our hosting provider (section 5).</p>
+
+    <h2>2. Information we collect when you sign in</h2>
+    <table>
+      <tr><th>Information</th><th>Why we use it</th></tr>
+      <tr><td><b>Sign-in details</b> from Google or GitHub: name, email address, profile picture link and the
+        account ID of the provider you chose. We request only basic profile and email access.</td>
+        <td>To create and secure your account, and to show your name and picture on your profile.</td></tr>
+      <tr><td><b>Session records</b>: a session token, the time it was created, and the IP address and device type
+        (user agent) at sign-in. Tokens issued by Google or GitHub at sign-in are stored with your account link.</td>
+        <td>To keep you signed in for up to 60 days, to let you sign out, and to detect abuse.</td></tr>
+      <tr><td><b>Profile you choose to fill in</b>: handle, display name, role, areas of expertise.</td>
+        <td>To show your public profile (section 4).</td></tr>
+      <tr><td><b>Learning activity</b>: which cards you completed and when, quiz answers, bookmarks and study lists,
+        streak and subsystem mastery.</td>
+        <td>To sync your progress between devices and show your streak and mastery.</td></tr>
+      <tr><td><b>Contributions</b>: fixes you share, comments, votes, "It worked for me" confirmations, reports you file
+        and blocks you set.</td>
+        <td>To run the community, rank useful answers, award reputation and keep the community safe.</td></tr>
+      <tr><td><b>Badge checks you request</b>: the number of your merged changes on the public AOSP and LineageOS
+        Gerrit servers, looked up with the email address you signed in with; and the evidence you write in a Verified OEM
+        Dev request.</td>
+        <td>To award the Gerrit Contributor and Verified OEM Dev badges.</td></tr>
+      <tr><td><b>Notification token</b> (only if you turn on "My fix was verified"): a Firebase Cloud Messaging token,
+        the topics you chose and the app version.</td>
+        <td>To send the notifications you asked for.</td></tr>
+    </table>
+
+    <h2>3. Protecting confidential information in logs</h2>
+    <p>Engineers often paste build and crash logs. Before anything you type leaves your device (searches, fixes,
+    comments, report notes), the app masks what it can detect as confidential, such as vendor namespaces, internal
+    links, IP and MAC addresses, email addresses, device serial numbers and IMEIs, build fingerprints, home-folder
+    user names, ticket IDs and the custom codenames you add under
+    <b>Profile &rarr; Privacy: custom codenames to always mask</b>. Your codename list stays on your device. Our server
+    checks again and masks or rejects content that still looks confidential. No automatic check is perfect: please
+    review what you share and never post information you are not allowed to disclose.</p>
+
+    <h2>4. What is public</h2>
+    <p>Your handle, display name, profile picture, role, expertise, reputation, badges, streak and published
+    contributions appear on your public profile (in the app and at a public web address) and next to the fixes and
+    comments you post. Published fixes and comments are licensed CC BY-SA 4.0, so others may reuse them with credit.
+    Your email address, sign-in details, progress, bookmarks, votes, reports and blocks are never public.</p>
+
+    <h2>5. Service providers</h2>
+    <p>These companies process information for us, only to provide the app:</p>
+    <ul>
+      <li><b>Cloudflare</b> hosts our server and database. See the
+        <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare Privacy Policy</a>.</li>
+      <li><b>Google</b>: Google Sign-In; Firebase Cloud Messaging for notifications you turn on; Firebase Crashlytics,
+        which receives crash reports (stack trace, device model, Android version, app version and an installation ID)
+        when the app crashes; and Google Play for distribution. See the
+        <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and
+        <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>.</li>
+      <li><b>GitHub</b>, if you sign in with GitHub. See the
+        <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</li>
+      <li><b>PostHog</b> (servers in the European Union) receives anonymous usage statistics (section 6). See the
+        <a href="https://posthog.com/privacy">PostHog Privacy Policy</a>.</li>
+    </ul>
+    <p>Information may be processed in countries other than yours, including the United States and the European
+    Union, under these providers' safeguards.</p>
+
+    <h2>6. Anonymous usage statistics</h2>
+    <p>To learn which features help engineers, the app sends simple events such as "screen viewed", "card opened",
+    "quiz answered (correct or not)", "sprint started" and "fix searched (number of results)". Events contain only
+    fixed choices, counts and yes/no values, never text you type, never your account or email, and are tied to a
+    random ID created on your device. Our analytics provider discards your IP address and does not look up your
+    location. You can turn this off at any time with <b>Profile &rarr; Share anonymous usage statistics</b>.</p>
+
+    <h2>7. Data sharing and sale</h2>
+    <p>We do not sell or rent your personal information and do not use it for advertising. We share it only with the
+    providers in section 5, when you make it public (section 4), or when the law requires it.</p>
+
+    <h2>8. Retention</h2>
+    <ul>
+      <li>Account, profile, progress and settings: until you delete your account.</li>
+      <li>Sessions expire after 60 days, or when you sign out.</li>
+      <li>Notification tokens: until you turn "My fix was verified" off or delete your account.</li>
+      <li>Database backups used for disaster recovery roll over within 30 days.</li>
+      <li>Crash reports: 90 days. Anonymous usage statistics: up to 1 year.</li>
+      <li>Fixes and comments you published remain public without your name after you delete your account, as allowed
+        by the CC BY-SA 4.0 licence you agreed to when posting. Ask us if you want specific posts removed. Reports you
+        filed stay in the moderation history without your name.</li>
+    </ul>
+
+    <h2>9. Your rights and choices</h2>
+    <ul>
+      <li><b>Access and export</b>: <b>Profile &rarr; Export my data</b> downloads everything linked to your account
+        as a file.</li>
+      <li><b>Correct</b>: <b>Profile &rarr; Edit profile</b>.</li>
+      <li><b>Delete</b>: <b>Profile &rarr; Delete account</b>, or on the web; see <a href="delete-data/">Data deletion</a>.</li>
+      <li><b>Notifications</b>: <b>Profile &rarr; Notifications</b>; every topic is off until you turn it on.</li>
+      <li><b>Usage statistics</b>: <b>Profile &rarr; Share anonymous usage statistics</b>.</li>
+    </ul>
+    <p>Depending on where you live (for example under the GDPR or India's Digital Personal Data Protection Act), you
+    may also have the right to object to or restrict processing and to complain to your data protection authority.
+    Contact us (section 13) and we will reply within 30 days.</p>
+
+    <h2>10. Security</h2>
+    <p>All traffic is encrypted in transit (HTTPS). On your device, the sign-in session is encrypted with a key held in
+    the Android Keystore. Access to production systems is limited to the publisher.</p>
+
+    <h2>11. Children</h2>
+    <p>The app is made for professional engineers and is not directed at children under 13. We do not knowingly collect
+    personal information from children. If you believe a child has signed up, contact us and we will delete the
+    account.</p>
+
+    <h2>12. Changes to this policy</h2>
+    <p>We may update this policy as the app changes. The effective date above shows the latest version; significant
+    changes will also be announced in the app.</p>
+
+    <h2>13. Contact</h2>
+    <p>Questions or requests: email <a href="mailto:contact2sdcode@gmail.com?subject=AOSP%20Insider%20privacy">contact2sdcode@gmail.com</a>
+    or open an issue at <a href="https://github.com/AOSP-Insider/privacy-policies/issues">github.com/AOSP-Insider/privacy-policies</a>.</p>
+  </div>
+  <footer class="muted"><a href="terms/">Terms of Service</a> &middot; <a href="delete-data/">Data deletion</a> &middot; <a href="../">All privacy policies</a></footer>
+</main>
+</body>
+</html>

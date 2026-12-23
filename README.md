@@ -12,6 +12,7 @@ https://aosp-insider.github.io/privacy-policies/
 | SmoothRec: Screen Recorder Pro (`com.sdcode.smoothrec`) | https://aosp-insider.github.io/privacy-policies/smoothrec/ (terms: `smoothrec/terms/`, data deletion: `smoothrec/delete-data/`) |
 | GhostFrame: Before & After (`com.sdcode.ghostframe`) | https://aosp-insider.github.io/privacy-policies/ghostframe/ (terms: `ghostframe/terms/`, data deletion: `ghostframe/delete-data/`) |
 | GearFlow (`com.sdcode.gearflow`) | https://aosp-insider.github.io/privacy-policies/gearflow/ (terms: `gearflow/terms/`, data deletion: `gearflow/delete-data/`, config: `apps/gearflow/config.json`) |
+| AOSP Insider (`com.sdcode.aospinsider`) | https://aosp-insider.github.io/privacy-policies/aosp-insider/ (terms: `aosp-insider/terms/`, data deletion: `aosp-insider/delete-data/`) |
 
 To add an app, create a folder named after it with an `index.html` (copy `tumble-sort/index.html`), then link it from `index.html` and this table.
 
